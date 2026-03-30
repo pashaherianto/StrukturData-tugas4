@@ -1,2 +1,2 @@
 # StrukturData-tugas4
-Tugas praktikum 2 matakuliah Struktur Data terkait link list
+Tugas praktikum 4 matakuliah Struktur Data terkait link list
